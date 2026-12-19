@@ -8,8 +8,8 @@
 #include <chrono>
 #include <omp.h>
 
-// Same clock as the sequential program. omp_get_wtime() only ticks every few
-// milliseconds with MinGW on Windows, which is too coarse for small matrices.
+// Same clock as the sequential program. omp_get_wtime() ticks about once a
+// millisecond with MinGW on Windows, which is too coarse for small matrices.
 static double now() {
     return std::chrono::duration<double>(
         std::chrono::steady_clock::now().time_since_epoch()).count();

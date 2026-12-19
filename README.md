@@ -25,4 +25,8 @@ When the process count is not a perfect square, MPI uses the largest square that
 python scripts/run_tests.py
 python scripts/benchmark.py
 ```
+Our timings are in `results/timings.csv` and the report is `Report_Team31.docx`.
 Set the `MPIEXEC` variable if `mpiexec` is not on the PATH.
+
+During testing, `mpiexec` once stopped with "Failed to post close command error 1717" on the first launch
+after a build. It did not happen again in more than 100 launches; if you see it, run the command again.
